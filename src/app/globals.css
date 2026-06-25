@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-ivory text-charcoal overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .bg-page {
+    background-color: #FAF8F5;
+    background-image:
+      linear-gradient(180deg, rgba(245, 240, 232, 0.6) 0%, transparent 40%),
+      linear-gradient(0deg, rgba(237, 230, 218, 0.4) 0%, transparent 30%);
+  }
+
+  .section-divider {
+    @apply mx-auto flex max-w-xs items-center justify-center gap-4 py-2;
+  }
+
+  .section-divider::before,
+  .section-divider::after {
+    content: "";
+    @apply h-px flex-1 bg-beige-deep;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 border border-gold bg-gold px-8 py-3 font-body text-xs font-semibold uppercase tracking-[0.2em] text-white transition-colors duration-300;
+  }
+
+  .btn-primary:hover {
+    @apply bg-gold-deep border-gold-deep;
+  }
+
+  .card-formal {
+    @apply border border-beige-deep bg-white/90 p-8 shadow-sm;
+  }
+}
